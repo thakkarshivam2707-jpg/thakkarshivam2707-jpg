@@ -24,5 +24,6 @@
 </picture>
 
 <a href="https://github.com/thakkarshivam2707-jpg">GitHub</a>
+<a href="https://ir-trading-journal.ai.studio/">Journal</a>
 
 <sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thakkarshivam2707-jpg">GitSkins</a></sub>
